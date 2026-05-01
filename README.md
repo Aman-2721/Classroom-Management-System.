@@ -1,0 +1,1 @@
+Classroom Management System is a Python-based CLI app for managing student and teacher records. Features include password-protected access, add/view/remove students, and add/view teachers with their specialities. Ideal for small classroom setups. Built with core Python — no external libraries required.
